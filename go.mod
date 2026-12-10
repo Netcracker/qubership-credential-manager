@@ -5,9 +5,9 @@ go 1.27.5
 // k8s versions set for compatibility with other components
 require (
 	go.uber.org/zap v1.27.1
-	k8s.io/api v0.37.3
-	k8s.io/apimachinery v0.37.3
-	k8s.io/client-go v0.37.3
+	k8s.io/api v0.37.4
+	k8s.io/apimachinery v0.37.4
+	k8s.io/client-go v0.37.4
 	sigs.k8s.io/controller-runtime v0.23.3
 )
 

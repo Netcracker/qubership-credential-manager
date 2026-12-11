@@ -29,7 +29,7 @@ RUN echo "https://dl-cdn.alpinelinux.org/alpine/edge/main" > /etc/apk/repositori
     && echo "https://dl-cdn.alpinelinux.org/alpine/edge/community" >> /etc/apk/repositories \
     && apk upgrade --no-cache \
     && apk add --update --upgrade --no-cache \
-        libcurl curl
+        libcurl curl libssl3 libcrypto3
 
 COPY --from=builder /workspace/build/_output/bin/qubership-credential-manager ${CONTROLLER}
 
